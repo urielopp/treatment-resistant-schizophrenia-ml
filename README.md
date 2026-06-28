@@ -60,3 +60,7 @@ To provide clinical transparency, an **Explainable Boosting Machine (EBM)** was 
 ## Limitations
 
 While the models successfully capture underlying patterns better than random chance, precision remains low when optimizing for high recall. This means the clinical model generates false positives and should be used strictly as an early-warning filtering tool, not as a definitive diagnostic instrument.
+
+---
+
+*Note: The detailed academic report containing the full mathematical methodology, comprehensive statistical outputs, and deep exploratory data analysis (EDA) is available in the repository in Catalan (`memoria.pdf`).*
